@@ -265,8 +265,8 @@
       "badges": ["HealthKit", "FamilySettings", "DeviceActivity"],
       "links": [
         {
-          "label": "TestFlight",
-          "url": "https://testflight.apple.com/join/Pc6G2gtd",
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/motivate-get-moving/id6798430809",
           "iconClass": "fa-brands fa-apple",
           "buttonClass": "download-button"
         },
