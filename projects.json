@@ -232,8 +232,8 @@
       "badges": ["Swift", "SwiftUI", "SpriteKit"],
       "links": [
         {
-          "label": "App Store",
-          "url": "https://apps.apple.com/us/app/motivate-get-moving/id6798430809",
+          "label": "Testflight",
+          "url": "https://testflight.apple.com/join/kfQHX2bq",
           "iconClass": "fa-brands fa-apple",
           "buttonClass": "download-button"
         },
