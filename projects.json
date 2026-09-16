@@ -232,8 +232,8 @@
       "badges": ["Swift", "SwiftUI", "SpriteKit"],
       "links": [
         {
-          "label": "TestFlight",
-          "url": "https://testflight.apple.com/join/kfQHX2bq",
+          "label": "App Store",
+          "url": "https://apps.apple.com/us/app/motivate-get-moving/id6798430809",
           "iconClass": "fa-brands fa-apple",
           "buttonClass": "download-button"
         },
@@ -260,8 +260,8 @@
       "description": "Motivate is an iOS app that blocks out distracting apps until your exercise goal is completed.",
       "featured": true,
       "featuredOrder": 3,
-      "status": "beta",
-      "statusLabel": "BETA",
+      "status": "prod",
+      "statusLabel": "PROD",
       "badges": ["HealthKit", "FamilySettings", "DeviceActivity"],
       "links": [
         {
