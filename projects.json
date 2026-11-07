@@ -465,6 +465,30 @@
       ]
     },
     {
+      "id": "luma",
+      "name": "Luma",
+      "category": "other",
+      "image": "assets/apps/other/luma.png",
+      "imageAlt": "Luma app icon",
+      "description": "A macOS menu bar app for turning the illuminated Apple logo on or off on supported MacBook Pro models.",
+      "featured": false,
+      "badges": ["macOS", "Menu Bar", "Hardware Control"],
+      "links": [
+        {
+          "label": "Website",
+          "url": "https://joshon360hz.github.io/LumaApp/",
+          "iconClass": "fa fa-globe",
+          "buttonClass": "download-button"
+        },
+        {
+          "label": "GitHub",
+          "url": "https://github.com/JoshOn360Hz/LumaApp",
+          "iconClass": "fa-brands fa-github",
+          "buttonClass": "download-button-github"
+        }
+      ]
+    },
+    {
       "id": "val-randomiser",
       "name": "Val Randomiser",
       "category": "other",

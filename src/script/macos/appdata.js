@@ -77,6 +77,17 @@ const appData = {
             { type: 'github', url: 'https://github.com/JoshOn360Hz/MomentsApp', label: 'GitHub' }
         ]
     },
+    luma: {
+        name: 'Luma',
+        icon: 'assets/apps/other/luma.png',
+        type: 'macOS App',
+        description: 'A macOS menu bar app for turning the illuminated Apple logo on or off on supported MacBook Pro models.',
+        tech: ['macOS', 'Menu Bar', 'Hardware Control'],
+        links: [
+            { type: 'website', url: 'https://joshon360hz.github.io/LumaApp/', label: 'Website' },
+            { type: 'github', url: 'https://github.com/JoshOn360Hz/LumaApp', label: 'GitHub' }
+        ]
+    },
     ht: {
         name: 'Horizon Travels',
         icon: 'assets/macos/icons/ht.png',

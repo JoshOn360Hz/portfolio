@@ -20,9 +20,9 @@ function createAppStoreCard(appId, app) {
     card.onclick = () => openAppDetails(appId);
     
     // Determine app type badge
-    let appType = 'App';
+    let appType = app.type || 'App';
     const techString = app.tech.join(' ').toLowerCase();
-    if (techString.includes('swift') || techString.includes('swiftui')) {
+    if (!app.type && (techString.includes('swift') || techString.includes('swiftui'))) {
         appType = 'iOS App';
     } else if (techString.includes('html') || techString.includes('javascript') || techString.includes('react') || techString.includes('flask')) {
         appType = 'Web App';
