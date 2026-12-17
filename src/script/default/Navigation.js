@@ -1,6 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
     const navLinks = document.querySelectorAll('.dock a[href^="#"]');
-    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link[href^="#"]');
     const sections = document.querySelectorAll('section[id]');
     
     // Set home as active by default
@@ -72,7 +71,7 @@ document.addEventListener('DOMContentLoaded', function() {
                 const sectionTop = section.offsetTop;
                 const sectionHeight = section.offsetHeight;
                 
-                if (scrollPosition >= sectionTop && scrollPosition < sectionTop + sectionHeight) {
+                if (scrollPosition >= sectionTop && sectionHeight > 0) {
                     currentSection = section.getAttribute('id');
                 }
             });
@@ -85,17 +84,15 @@ document.addEventListener('DOMContentLoaded', function() {
             }
             
             link.classList.remove('active');
+            link.removeAttribute('aria-current');
             if (link.getAttribute('href') === `#${currentSection}`) {
                 link.classList.add('active');
+                link.setAttribute('aria-current', 'location');
             }
         });
 
-        mobileNavLinks.forEach(link => {
-            link.classList.toggle('active', link.getAttribute('href') === `#${currentSection}`);
-        });
-
-        document.dispatchEvent(new CustomEvent('activeSectionChange', {
-            detail: { sectionId: currentSection }
-        }));
     }
+
+    window.addEventListener('resize', updateActiveTab);
+    updateActiveTab();
 });

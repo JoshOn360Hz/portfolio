@@ -36,51 +36,6 @@
     }
 }
 
-/* Hide app drawer button on mobile, show on desktop */
-@media (max-width: 768px) {
-    .dock {
-        display: none;
-    }
-    
-    .all-projects-dock-item {
-        display: none;
-    }
-    
-    .divider-before-all-projects {
-        display: none;
-    }
-    
-    /* Hide Alternative UI button on mobile */
-    .alternative-ui-button {
-        display: none;
-    }
-    
-    /* Hide macOS link on mobile */
-    .macos-link {
-        display: none;
-    }
-}
-
-/* Show app drawer button only on desktop */
-@media (min-width: 769px) {
-    .all-projects-dock-item {
-        display: list-item;
-    }
-    
-    .divider-before-all-projects {
-        display: list-item;
-    }
-    
-    /* Hide projects nav link and section on desktop */
-    .projects-nav-link {
-        display: none;
-    }
-    
-    #projects {
-        display: none;
-    }
-}
-
 /* Responsive Design */
 @media (max-width: 768px) {
     main {
@@ -133,24 +88,10 @@
         gap: 16px;
     }
     
-    .dock {
-        bottom: 16px;
-        padding: 6px;
-    }
-    
-    .dock li a {
-        padding: 8px 12px;
-        font-size: 12px;
-    }
-    
-    .dock li a span {
-        display: none;
-    }
-    
-    .dock li a i {
-        font-size: 18px;
-    }
-    
+
+
+
+
     .experience-timeline {
         padding-left: 0;
     }
@@ -225,15 +166,7 @@
         display: none;
     }
     
-    .dock {
-        bottom: 12px;
-    }
-    
-    .dock li a {
-        padding: 8px 10px;
-    }
-    
-    .dock li a i {
-        font-size: 16px;
-    }
+
+
+
 }

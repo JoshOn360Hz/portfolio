@@ -1,130 +1,176 @@
-.hero {
-    margin-bottom: 140px;
+:root {
+    --section-gap: clamp(72px, 7vw, 104px);
+    --card-gap: clamp(18px, 1.8vw, 24px);
+    --card-padding: clamp(20px, 2.1vw, 28px);
+    --bg: #090a10;
+    --text-secondary: #b4b6c6;
+    --indigo: #6862eb;
 }
-
-.hero-content {
-    max-width: 100%;
+html { scroll-padding-top: 28px }
+body { background: var(--bg); overflow-x: clip }
+body::before { display: none }
+main { max-width: 1260px; padding: 0 44px 110px }
+.section { margin-bottom: var(--section-gap) }
+.section-title { font-size: 29px; letter-spacing: -.9px; margin-bottom: 32px }
+#home { position: relative; padding-top: 36px; margin-bottom: var(--section-gap) }
+.mast, .mast span, .actions, .actions a, #openDrawer {
+    display: flex;
+    align-items: center;
+    gap: 9px;
 }
-
-.profile-image {
-    width: 200px;
-    height: 200px;
-    border-radius: 50%;
-    object-fit: cover;
-    margin-bottom: 32px;
-    border: 4px solid var(--surface);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+.mast { justify-content: space-between; margin-bottom: clamp(56px, 5vw, 72px) }
+.mast strong { font-size: 18px; letter-spacing: -.6px }
+.mast span, .profile-links a { color: #cccddd }
+.mast span { font-size: 14px }
+#wave {
+    position: absolute;
+    z-index: -1;
+    width: min(78%, 50vw + 8%);
+    height: 430px;
+    top: 38px;
+    left: 42%;
+    background: radial-gradient(ellipse 55% 44% at 60% 55%, #36338c55, transparent);
+    mask-image: linear-gradient(to right, transparent, black 24%, black 88%, transparent);
 }
-
-.greeting {
-    padding-top: 20px;
-    font-size: 64px;
-    font-weight: 700;
-    margin-bottom: 24px;
-    letter-spacing: -2px;
-    line-height: 1.05;
+#home h1 { font-size: clamp(55px, 6vw, 82px); letter-spacing: -.065em; line-height: 1.1 }
+#home h1 img { width: .86em; vertical-align: -.07em }
+.role { margin-top: 8px; font-size: clamp(24px, 2.6vw, 36px); font-weight: 600; letter-spacing: -.04em; color: #aaa2ff }
+.summary { font-size: 18px; max-width: min(480px, 49%); color: #c2c3d0; margin: 18px 0 30px }
+.actions { gap: 16px }
+.actions a {
+    font-size: 15px;
+    padding: 12px 20px;
 }
-
-.intro-lead {
-    font-size: 24px;
-    line-height: 1.4;
-    color: var(--text-secondary);
-    margin-bottom: 14px;
-    font-weight: 400;
-    max-width: 720px;
+.featured-section-header { margin-bottom: 30px; flex-direction: row; align-items: center }
+#openDrawer { background: none; color: #b2abff; border: none; padding: 6px 0; font: inherit; font-weight: 600; font-size: 15px; cursor: pointer }
+#openDrawer:hover { color: white }
+.featured-projects-grid { grid-template-columns: repeat(3,minmax(0,1fr)); gap: var(--card-gap) }
+.project-card { background: rgb(24 24 26 / 40%) }
+.showcase .project-card {
+    min-height: 0;
+    padding: var(--card-padding);
+    border-color: #ffffff1c;
 }
-
-.location-badge {
+.featured-card-head { grid-template-columns: 60px auto; margin: 0 }
+.featured-card-head .project-icon { margin: 0; width: 60px; height: 60px; border-radius: 14px }
+.featured-project-title-row { display: block; padding: 0 }
+.featured-project-title-row h3 { font-size: 23px }
+.featured-project-title-row small { color: var(--text-secondary) }
+.showcase .project-card .project-description { line-height: 1.65; margin: 20px 0; color: #c6c8d6 }
+.showcase .project-card .badge { padding: 4px 8px; background: #ffffff0c; border-radius: 7px; color: #cecfe1 }
+:is(#featuredProjectsGrid, #drawerProjects) .project-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    container-type: inline-size;
+}
+:is(#featuredProjectsGrid, #drawerProjects) .project-buttons a {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
-    padding: 6px 14px;
-    margin-bottom: 56px;
-    border: 1px solid var(--border);
-    border-radius: 999px;
-    background: var(--surface);
-    color: var(--text);
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 1;
-}
-
-.location-badge i {
-    color: var(--indigo);
-    font-size: 14px;
-}
-
-.intro-subtitle {
-    font-size: 28px;
-    font-weight: 600;
-    text-align: left;
-    margin-bottom: 32px;
-    letter-spacing: -0.8px;
-    color: var(--text);
-}
-
-.intro-cards {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
-}
-
-.intro-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-xl);
-    padding: 36px 28px;
-    box-shadow: var(--shadow-md);
-    position: relative;
-    overflow: hidden;
-}
-
-.intro-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    height: 3px;
-    opacity: 0.8;
-}
-
-.intro-card-header {
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 20px;
-}
-
-.intro-icon {
-    width: 56px;
-    height: 56px;
-    background: linear-gradient(135deg, var(--indigo), var(--indigo));
-    border-radius: var(--radius-lg);
-    display: flex;
-    align-items: center;
     justify-content: center;
-    flex-shrink: 0;
-    box-shadow: 0 4px 16px rgba(88, 86, 214, 0.2);
+    flex: 1 0 auto;
+    width: auto;
+    gap: 6px;
+    padding: 11px 8px;
+    font-size: 13px;
+    line-height: 18px;
 }
-
-.intro-icon i {
-    font-size: 24px;
-    color: #ffffff;
-}
-
-.intro-card-title {
-    font-size: 18px;
+.actions a,
+:is(#featuredProjectsGrid, #drawerProjects) .project-buttons a {
+    border-radius: 10px;
+    border: 1px solid #ffffff21;
+    background: linear-gradient(#ffffff10, #ffffff08);
+    color: #efefff;
+    text-decoration: none;
+    white-space: nowrap;
     font-weight: 600;
-    color: var(--text);
-    margin: 0;
-    letter-spacing: -0.3px;
+    transition: background-color .18s, border-color .18s, transform .18s;
+}
+.actions a:first-child,
+:is(#featuredProjectsGrid, #drawerProjects) .project-buttons a:first-child {
+    background-color: #786aff38;
+    border-color: #a89cff60;
+    color: #e1ddff;
+}
+.actions a:is(:hover, :focus-visible),
+:is(#featuredProjectsGrid, #drawerProjects) .project-buttons a:is(:hover, :focus-visible) {
+    background-color: #786aff55;
+    border-color: #b2aaffaa;
+    transform: translateY(-1px);
+}
+.actions a:active,
+:is(#featuredProjectsGrid, #drawerProjects) .project-buttons a:active { transform: translateY(0) }
+@container (max-width: 295px) {
+    :is(#featuredProjectsGrid, #drawerProjects) .project-buttons a:nth-child(3) { flex-basis: 100% }
+}
+.dock ul { gap: 6px }
+.dock li a { padding: 10px 12px; font-size: 14px; height: 44px }
+.dock li b { font: bold 18px Arial }
+@media (max-width: 1020px) {
+    main { padding-inline: 28px }
+    .showcase .project-card { padding-block: 24px; padding-inline: 18px }
+    .dock li a { padding-inline: 8px }
+    .dock li.divider { margin-inline: 3px }
+    .showcase .project-card .badge { font-size: 11px; padding-inline: 5px }
+}
+@media (max-width: 768px) {
+    main { padding-inline: 20px }
+    .mast span { display: none }
+    .mast { margin-bottom: 48px }
+    #home { margin-bottom: 64px; padding-top: 28px }
+    #wave { top: 20px; left: 30%; width: calc(50vw + 20%); height: 230px; opacity: .28 }
+    .summary { max-width: 470px; font-size: 16px }
+    #home h1 { font-size: clamp(39px,10vw,60px) }
+    .actions a { font-size: 14px; padding: 10px 13px }
 }
 
-.intro-card p {
-    font-size: 15px;
-    line-height: 1.6;
-    color: var(--text-secondary);
-    margin: 0;
-    font-weight: 400;
+@media (max-width: 768px) {
+    #featured-projects { display: block }
+    .featured-projects-grid { grid-template-columns: 1fr }
+    .featured-section-header { margin-bottom: 16px; gap: 6px }
+    .featured-section-header .section-title { font-size: clamp(20px, 6vw, 26px) }
+    #openDrawer { min-height: 44px; font-size: 14px; gap: 5px; white-space: nowrap }
+    #openDrawer .view-all-label span { display: none }
+    .showcase .project-card { padding: 18px }
+    .showcase .project-card .project-description { margin: 14px 0 }
+    .showcase .tech-badges { margin-bottom: 16px }
+    :is(#drawerProjects, #featuredProjectsGrid) .project-buttons a { min-height: 44px }
+}
+
+@media (min-width: 769px) {
+    #featured-projects.section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding-block: calc(var(--mast-height) + 16px) 94px;
+        scroll-margin-top: -28px;
+        margin-bottom: 0;
+    }
+    #featured-projects .featured-section-header { margin-bottom: clamp(16px, 2.5vh, 30px) }
+    #featuredProjectsGrid {
+        --card-padding: clamp(16px, 4vh - 12px, 28px);
+        grid-auto-rows: 1fr;
+        gap: clamp(14px, 2vh, 24px);
+    }
+    #featuredProjectsGrid .project-description { margin-block: clamp(10px, 3vh - 11px, 20px) }
+    #featuredProjectsGrid .tech-badges { margin-bottom: clamp(10px, 3vh - 11px, 20px) }
+}
+@media (min-width: 769px) and (max-height: 820px) {
+    #featuredProjectsGrid .featured-card-head { grid-template-columns: 48px auto }
+    #featuredProjectsGrid .project-icon { width: 48px; height: 48px; border-radius: 12px }
+    #featuredProjectsGrid .project-description { line-height: 1.45 }
+    #featuredProjectsGrid .project-buttons a { padding-block: 8px }
+}
+@media (min-width: 769px) and (max-width: 1100px) {
+    #featuredProjectsGrid .project-card { padding: 16px }
+    #featuredProjectsGrid h3 { font-size: 19px }
+    #featuredProjectsGrid .project-description { font-size: 14px; line-height: 1.4; margin-block: 10px }
+    #featuredProjectsGrid .tech-badges { margin-bottom: 10px }
+    #featuredProjectsGrid .project-buttons { gap: 5px }
+    #featuredProjectsGrid .project-buttons a { padding: 7px 4px; font-size: 12px; gap: 4px }
+}
+@media (max-width: 768px) {
+    #featuredProjectsGrid .featured-project-card:nth-child(n+4) { display: none }
 }

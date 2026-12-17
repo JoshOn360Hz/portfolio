@@ -1,0 +1,124 @@
+
+.mast .profile-links {
+    display: flex;
+    align-items: center;
+    margin-right: -8px;
+}
+.profile-links a {
+    display: grid;
+    place-items: center;
+    width: clamp(38px, 11vw, 46px);
+    height: 44px;
+    border-radius: 12px;
+    text-decoration: none;
+}
+.profile-links a:is(:hover, :focus-visible, :active) {
+    background: #ffffff16;
+    color: #fff;
+}
+.profile-links svg { width: 20px; height: 20px }
+.profile-links b { font: bold 20px Arial }
+.profile-cv {
+    width: 20px;
+    height: 20px;
+    background: currentColor;
+    -webkit-mask: url('../../../assets/icon/cv.png') center / contain no-repeat;
+    mask: url('../../../assets/icon/cv.png') center / contain no-repeat;
+}
+#home .mast strong { font-size: clamp(15px, 4.6vw, 18px) }
+html { --mast-height: calc(68px + env(safe-area-inset-top)) }
+.section:not(#home) { scroll-margin-top: var(--mast-height) }
+#home.section { padding-top: calc(var(--mast-height) + 40px) }
+#home .mast {
+    position: fixed;
+    inset: 0 0 auto;
+    z-index: 900;
+    height: var(--mast-height);
+    padding: env(safe-area-inset-top) 20px 0;
+    gap: 4px;
+    margin: 0;
+    background: rgb(9 10 16 / 88%);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
+}
+@media (max-width: 768px) {
+    #home .mast:not(.is-scrolled) {
+        background: transparent;
+        -webkit-backdrop-filter: none;
+        backdrop-filter: none;
+    }
+    #home .mast.is-hidden:not(:has(:focus-visible)) { transform: translateY(-100%) }
+}
+@media (prefers-reduced-motion: no-preference) {
+    #home .mast { transition: transform .22s ease }
+}
+.dock.portfolio-dock {
+    display: block;
+    bottom: max(14px, env(safe-area-inset-bottom));
+    width: min(96vw, 440px);
+    border-radius: 999px;
+    padding: 6px;
+}
+.dock.portfolio-dock ul { gap: 2px }
+.portfolio-dock li { flex: 1; min-width: 0 }
+@media (max-width: 768px) {
+    .portfolio-dock li:has(a[href="#experience"]) { flex: 1.2 }
+}
+.dock.portfolio-dock li a {
+    height: 56px;
+    flex-direction: column;
+    gap: 4px;
+    padding: 0;
+    justify-content: center;
+    border-radius: 999px;
+}
+.portfolio-dock li a span {
+    display: block;
+    font-size: clamp(10px, 2.9vw, 12px);
+    font-weight: 600;
+    line-height: 1.2;
+}
+.portfolio-dock svg { width: 22px; height: 22px }
+.portfolio-dock a:active { background: #ffffff20 }
+
+html { scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom)) }
+
+@media (min-width: 769px) {
+    #home .mast {
+        padding-inline: max(44px, (100% - 1172px) / 2);
+        gap: 22px;
+    }
+    .mast .profile-links { margin-left: auto; margin-right: 0 }
+    #home .mast span {
+        border-left: 1px solid #ffffff30;
+        padding-left: 22px;
+    }
+    #home.section {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+        min-height: 100dvh;
+        padding-block: calc(var(--mast-height) + 24px) 100px;
+        margin-bottom: 0;
+    }
+    #home #wave {
+        top: 50%;
+        transform: translateY(-50%);
+    }
+    .dock.portfolio-dock { width: max-content; bottom: 18px }
+    .dock.portfolio-dock ul { gap: 6px }
+    .dock.portfolio-dock li { flex: none }
+    .dock.portfolio-dock li a {
+        height: 44px;
+        flex-direction: row;
+        gap: 8px;
+        padding-inline: 16px;
+    }
+    .portfolio-dock li a span { font-size: 14px; font-weight: 500 }
+    .portfolio-dock svg { width: 18px; height: 18px }
+}
+@media (min-width: 769px) and (max-width: 1020px) {
+    #home .mast { padding-inline: 28px }
+}
