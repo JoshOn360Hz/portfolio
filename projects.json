@@ -6,12 +6,12 @@
       "category": "ios",
       "image": "assets/apps/iOS/TailTag.png",
       "imageAlt": "TailTag app icon",
-      "description": "A planespotter app that helps you track aircraft you have seen. Perfect for aviation enthusiasts.",
+      "description": "Log the aircraft you spot and keep track of your sightings.",
       "featured": true,
       "featuredOrder": 1,
       "status": "prod",
       "statusLabel": "PROD",
-      "badges": ["Swift", "SwiftUI", "CoreData"],
+      "badges": ["Swift", "SwiftUI", "Core Data"],
       "links": [
         {
           "label": "App Store",
@@ -39,7 +39,7 @@
       "category": "ios",
       "image": "assets/apps/iOS/cumulus.png",
       "imageAlt": "Cumulus app icon",
-      "description": "A simple, Vision OS inspired weather app available on iOS, iPadOS and macOS.",
+      "description": "Check the weather on iPhone, iPad and Mac in a visionOS-inspired interface.",
       "featured": true,
       "featuredOrder": 2,
       "status": "prod",
@@ -73,9 +73,10 @@
       "image": "assets/apps/iOS/latch.png",
       "imageAlt": "Latch app icon",
       "description": "Latch is a local password manager designed for secure credential storage, with built-in TOTP support.",
-      "featured": false,
-      "status": "beta",
-      "statusLabel": "BETA",
+      "featured": true,
+      "featuredOrder": 4,
+      "status": "prod",
+      "statusLabel": "PROD",
       "badges": ["Swift", "SwiftUI", "Keychain"],
       "links": [
         {
@@ -165,7 +166,8 @@
       "image": "assets/apps/iOS/Pulse.png",
       "imageAlt": "Pulse app icon",
       "description": "Pulse is a diagnostics app designed to help verify the core functionality of your iPhone.",
-      "featured": false,
+      "featured": true,
+      "featuredOrder": 6,
       "badges": ["Swift", "SwiftUI", "Diagnostics"],
       "links": [
         {
@@ -257,7 +259,7 @@
       "category": "ios",
       "image": "assets/apps/iOS/motivate.png",
       "imageAlt": "Motivate app icon",
-      "description": "Motivate is an iOS app that blocks out distracting apps until your exercise goal is completed.",
+      "description": "Block distracting apps until you reach your daily exercise goal.",
       "featured": true,
       "featuredOrder": 3,
       "status": "prod",
@@ -326,7 +328,7 @@
       "category": "web",
       "image": "assets/apps/web/UWEAI.png",
       "imageAlt": "UWE AI app icon",
-      "description": "Website for the UWE AI Autonomous Racing Society, showcasing autonomous racing technology.",
+      "description": "The website for UWE’s autonomous racing society, showcasing its driverless racing technology.",
       "featured": false,
       "badges": ["HTML", "CSS", "JavaScript"],
       "links": [
@@ -470,8 +472,10 @@
       "category": "other",
       "image": "assets/apps/other/luma.png",
       "imageAlt": "Luma app icon",
-      "description": "A macOS menu bar app for turning the illuminated Apple logo on or off on supported MacBook Pro models.",
-      "featured": false,
+      "description": "Control the illuminated Apple logo on supported MacBook Pro models from the menu bar.",
+      "featured": true,
+      "featuredOrder": 5,
+      "featuredType": "macOS App",
       "badges": ["macOS", "Menu Bar", "Hardware Control"],
       "links": [
         {
@@ -494,7 +498,7 @@
       "category": "other",
       "image": "assets/apps/other/val.png",
       "imageAlt": "ValRandomiser icon",
-      "description": "C application with nice UI to randomly select Valorant agents, also available as web WASM app.",
+      "description": "Pick a random Valorant agent with a C app that runs in the browser via WebAssembly.",
       "featured": false,
       "badges": ["C", "Gaming", "WASM"],
       "links": [

@@ -1,8 +1,5 @@
 (function () {
     const featuredProjectsGrid = document.querySelector('.featured-projects-grid');
-    const projectsGrid = document.querySelector('#projects .projects-grid');
-    const filterButtons = document.querySelectorAll('#projects .filter-btn');
-    const defaultFilter = 'ios';
 
     function renderProjectButtons(links) {
         return links.map(link => {
@@ -14,18 +11,11 @@
         return badges.map(badge => `<span class="badge">${badge}</span>`).join('');
     }
 
-    function getFeaturedLinks(links) {
-        const safeLinks = Array.isArray(links) ? links : [];
-        const githubLink = safeLinks.find(link => (link.label || '').toLowerCase() === 'github');
-        const appleLink = safeLinks.find(link => (link.iconClass || '').toLowerCase().includes('fa-apple'));
-
-        return [appleLink, githubLink].filter(Boolean);
+    function getFeaturedLinks(project) {
+        return project.links.filter(link => project.category !== 'ios' || link.label !== 'Website');
     }
 
     function renderFeaturedCard(project) {
-        const statusClass = project.status ? `status-${project.status}` : '';
-        const statusLabel = project.statusLabel || '';
-
         return `
             <div class="project-card featured-project-card" data-category="${project.category}">
                 <div class="featured-card-head">
@@ -34,7 +24,7 @@
                     </div>
                     <div class="featured-project-title-row">
                         <h3>${project.name}</h3>
-                        ${statusLabel ? `<span class="status-badge ${statusClass}">${statusLabel}</span>` : ''}
+                        <small>${project.featuredType || 'iOS App'}</small>
                     </div>
                 </div>
                 <p class="project-description">${project.description}</p>
@@ -42,36 +32,11 @@
                     ${renderBadges(project.badges)}
                 </div>
                 <div class="project-buttons">
-                    ${renderProjectButtons(getFeaturedLinks(project.links))}
+                    ${renderProjectButtons(getFeaturedLinks(project))}
+                    ${project.id === "cumulus" ? '<a href="case-study.html">Case study &nearr;</a>' : ""}
                 </div>
             </div>
         `;
-    }
-
-    function renderProjectCard(project) {
-        return `
-            <div class="project-card" data-category="${project.category}">
-                <div class="project-icon">
-                    <img src="${project.image}" alt="${project.imageAlt}">
-                </div>
-                <h3>${project.name}</h3>
-                <p class="project-description">${project.description}</p>
-                <div class="tech-badges">
-                    ${renderBadges(project.badges)}
-                </div>
-                <div class="project-buttons">
-                    ${renderProjectButtons(project.links)}
-                </div>
-            </div>
-        `;
-    }
-
-    function applyFilterButtonState(activeFilter) {
-        filterButtons.forEach(button => {
-            const isActive = button.getAttribute('data-filter') === activeFilter;
-            button.classList.toggle('active', isActive);
-            button.setAttribute('aria-pressed', String(isActive));
-        });
     }
 
     function renderFeaturedProjects(projects) {
@@ -84,28 +49,6 @@
             .sort((a, b) => (a.featuredOrder || 0) - (b.featuredOrder || 0));
 
         featuredProjectsGrid.innerHTML = featured.map(renderFeaturedCard).join('');
-    }
-
-    function renderProjectsGrid(projects, activeFilter) {
-        if (!projectsGrid) {
-            return;
-        }
-
-        const filtered = projects.filter(project => project.category === activeFilter);
-        projectsGrid.innerHTML = filtered.map(renderProjectCard).join('');
-    }
-
-    function setupFilters(projects) {
-        applyFilterButtonState(defaultFilter);
-        renderProjectsGrid(projects, defaultFilter);
-
-        filterButtons.forEach(button => {
-            button.addEventListener('click', function () {
-                const filter = this.getAttribute('data-filter') || defaultFilter;
-                applyFilterButtonState(filter);
-                renderProjectsGrid(projects, filter);
-            });
-        });
     }
 
     function parseProjectsPayload(payload) {
@@ -153,9 +96,7 @@
             featuredProjectsGrid.innerHTML = renderFallbackMarkup(message, true);
         }
 
-        if (projectsGrid) {
-            projectsGrid.innerHTML = renderFallbackMarkup(message, true);
-        }
+
 
         attachRetryHandlers();
     }
@@ -198,7 +139,6 @@
         window.__projectsDataPromise
             .then(projects => {
                 renderFeaturedProjects(projects);
-                setupFilters(projects);
 
                 document.dispatchEvent(new CustomEvent('projectsDataLoaded', {
                     detail: { projects: projects }

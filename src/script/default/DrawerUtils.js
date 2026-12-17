@@ -5,6 +5,7 @@ const closeDrawerBtn = document.getElementById('closeProjectDrawer');
 const drawerProjectsGrid = document.getElementById('drawerProjects');
 const drawerSearch = document.getElementById('drawerSearch');
 const drawerFilterButtons = document.querySelectorAll('.drawer-filter-btn');
+const resetProjects = document.getElementById('resetProjects');
 const noResults = document.getElementById('noResults');
 const drawerPanel = appDrawer ? appDrawer.querySelector('.app-drawer') : null;
 const drawerOpenTriggers = [openDrawerBtn, openDrawerDockBtn].filter(Boolean);
@@ -28,13 +29,20 @@ function renderBadges(badges) {
     return badges.map(badge => `<span class="badge">${badge}</span>`).join('');
 }
 
+const categoryLabels = { ios: 'iOS App', web: 'Web', hardware: 'Hardware', other: 'Other' };
+
 function renderDrawerCard(project) {
     return `
         <div class="project-card" data-category="${project.category}">
-            <div class="project-icon">
-                <img src="${project.image}" alt="${project.imageAlt}">
+            <div class="featured-card-head">
+                <div class="project-icon">
+                    <img src="${project.image}" alt="${project.imageAlt}">
+                </div>
+                <div class="featured-project-title-row">
+                    <h3>${project.name}</h3>
+                    <small>${categoryLabels[project.category]}</small>
+                </div>
             </div>
-            <h3>${project.name}</h3>
             <p class="project-description">${project.description}</p>
             <div class="tech-badges">
                 ${renderBadges(project.badges)}
@@ -82,8 +90,9 @@ function setDrawerTriggerState(isOpen) {
 }
 
 function setActiveFilterButton(filter) {
-    drawerFilterButtons.forEach(button => {
+    drawerFilterButtons.forEach((button, index) => {
         const isActive = button.getAttribute('data-filter') === filter;
+        if (isActive) button.parentElement.style.setProperty('--selected', index);
         button.classList.toggle('active', isActive);
         button.setAttribute('aria-pressed', String(isActive));
     });
@@ -94,6 +103,7 @@ function applyDrawerState() {
 
     if (drawerProjectsGrid) {
         drawerProjectsGrid.innerHTML = filteredProjects.map(renderDrawerCard).join('');
+        drawerProjectsGrid.scrollTop = 0;
         drawerProjectsGrid.style.display = filteredProjects.length === 0 ? 'none' : '';
     }
 
@@ -119,7 +129,8 @@ function trapDrawerFocus(event) {
         return;
     }
 
-    const focusableElements = (drawerPanel || appDrawer).querySelectorAll(focusableSelector);
+    const focusableElements = Array.from((drawerPanel || appDrawer).querySelectorAll(focusableSelector))
+        .filter(element => element.getClientRects().length);
     if (!focusableElements.length) {
         return;
     }
@@ -145,7 +156,7 @@ async function openDrawer(event) {
         event.preventDefault();
     }
 
-    previousFocusedElement = document.activeElement;
+    previousFocusedElement = event?.currentTarget || document.activeElement;
     try {
         await ensureProjectsLoaded();
     } catch (error) {
@@ -158,11 +169,8 @@ async function openDrawer(event) {
     document.body.style.overflow = 'hidden';
     updateDrawerState({ activeFilter: 'all', searchTerm: '' });
 
-    if (drawerSearch) {
-        setTimeout(() => {
-            drawerSearch.focus();
-        }, 300);
-    }
+    const focusTarget = window.matchMedia('(max-width: 768px)').matches ? closeDrawerBtn : drawerSearch;
+    focusTarget.focus({ preventScroll: true });
 }
 
 function closeDrawer() {
@@ -177,9 +185,14 @@ function closeDrawer() {
     updateDrawerState({ activeFilter: 'all', searchTerm: '' });
 
     if (previousFocusedElement && typeof previousFocusedElement.focus === 'function') {
-        previousFocusedElement.focus();
+        previousFocusedElement.focus({ preventScroll: true });
     }
 }
+
+resetProjects.addEventListener('click', () => {
+    updateDrawerState({ activeFilter: 'all', searchTerm: '' });
+    drawerFilterButtons[0].focus();
+});
 
 if (drawerFilterButtons.length) {
     drawerFilterButtons.forEach(button => {
@@ -187,7 +200,7 @@ if (drawerFilterButtons.length) {
             const nextFilter = this.getAttribute('data-filter') || 'all';
             updateDrawerState({
                 activeFilter: nextFilter,
-                searchTerm: ''
+                searchTerm: drawerState.searchTerm
             });
         });
     });
@@ -196,7 +209,7 @@ if (drawerFilterButtons.length) {
 if (drawerSearch) {
     drawerSearch.addEventListener('input', function () {
         updateDrawerState({
-            activeFilter: 'all',
+            activeFilter: drawerState.activeFilter,
             searchTerm: this.value
         });
     });

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Josh Mansfield builds and ships iOS and frontend products end-to-end, from design to release.">
+    <meta name="description" content="Josh Mansfield is a full-stack developer specialising in mobile development and UI design, with experience in SwiftUI, React Native, Go and AWS.">
     <meta name="author" content="Josh Mansfield">
     <meta name="theme-color" content="#000000">
     <meta name="apple-mobile-web-app-title" content="Josh Mansfield" />
@@ -11,14 +11,14 @@
     <!-- Open Graph / Social Media -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://joshmansfielddevelopment.com">
-    <meta property="og:title" content="Josh Mansfield - iOS & Frontend Developer">
-    <meta property="og:description" content="Shipped iOS apps, frontend engineering experience, and full product ownership from idea to release.">
+    <meta property="og:title" content="Josh Mansfield | Full-Stack Developer">
+    <meta property="og:description" content="Josh Mansfield is a full-stack developer specialising in mobile development and UI design, with experience in SwiftUI, React Native, Go and AWS.">
     <meta property="og:image" content="assets/favico/web-app-manifest-512x512.png">
     
     <!-- Twitter -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Josh Mansfield - iOS & Frontend Developer">
-    <meta name="twitter:description" content="Shipped iOS apps, frontend engineering experience, and full product ownership from idea to release.">
+    <meta name="twitter:title" content="Josh Mansfield | Full-Stack Developer">
+    <meta name="twitter:description" content="Josh Mansfield is a full-stack developer specialising in mobile development and UI design, with experience in SwiftUI, React Native, Go and AWS.">
     <meta name="twitter:image" content="assets/favico/web-app-manifest-512x512.png">
 
     <!-- Favicons -->
@@ -28,7 +28,7 @@
     <link rel="apple-touch-icon" sizes="180x180" href="assets/favico/apple-touch-icon.png" />
     <link rel="manifest" href="assets/favico/site.webmanifest" />
 
-    <title>Josh Mansfield</title>
+    <title>Josh Mansfield | Full-Stack Developer</title>
 
     <!-- Stylesheets -->
     <link rel="stylesheet" href="src/style/default/base.css">
@@ -36,14 +36,16 @@
     <link rel="stylesheet" href="src/style/default/buttons.css">
     <link rel="stylesheet" href="src/style/default/dock.css">
     <link rel="stylesheet" href="src/style/default/drawer.css">
-    <link rel="stylesheet" href="src/style/default/mobile-nav.css">
-    <link rel="stylesheet" href="src/style/default/intro.css">
+    <link rel="stylesheet" href="src/style/default/portfolio-nav.css">
+
     <link rel="stylesheet" href="src/style/default/projects.css">
     <link rel="stylesheet" href="src/style/default/skills.css">
     <link rel="stylesheet" href="src/style/default/experience.css">
     <link rel="stylesheet" href="src/style/default/easter-egg.css">
     <link rel="stylesheet" href="src/style/default/media-queries.css">
 
+    <link rel="stylesheet" href="src/style/default/intro.css">
+    <script defer src="src/script/default/Wave.js"></script>
     <!-- Font Awesome -->
     <script src="https://kit.fontawesome.com/e2cf8702e2.js" crossorigin="anonymous"></script>
 
@@ -56,74 +58,35 @@
         </div>
     </noscript>
     <main>
-        <section id="home" class="section hero">
-            <div class="hero-content">
-                <div class="hero-header">
-                    <h2 class="greeting">Hi, I'm Josh <img src="assets/ico/hand-wave.png" alt="wave" style="width:1em;height:1em;vertical-align:-0.15em;" aria-hidden="true"></h2>
-                    <p class="intro-lead">I build and ship iOS and cross platform apps using Swift, SwiftUI and React Native, with experience building web applications in React.</p>
-                    <div class="location-badge" aria-label="Location: London and Bristol"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>London / Bristol</span></div>
-                </div>
-                <h3 class="intro-subtitle">Why Choose Me?</h3>
-                <div class="intro-cards">
-                    <div class="intro-card">
-                        <div class="intro-card-header">
-                            <div class="intro-icon">
-                                <i class="fa-brands fa-apple"></i>
-                            </div>
-                            <h4 class="intro-card-title">iOS Development</h4>
-                        </div>
-                        <p>Built and shipped multiple iOS apps using SwiftUI and React Native, including apps with Live Activities, WidgetKit, and real-world users.</p>
-                    </div>
-                    <div class="intro-card">
-                        <div class="intro-card-header">
-                            <div class="intro-icon">
-                                <i class="fa-solid fa-code"></i>
-                            </div>
-                            <h4 class="intro-card-title">Web Development</h4>
-                        </div>
-                        <p>Designed and built modern web dashboards using React and TypeScript, focusing on performance and usability.</p>
-                    </div>
-                    <div class="intro-card">
-                        <div class="intro-card-header">
-                            <div class="intro-icon">
-                                <i class="fa-solid fa-rocket"></i>
-                            </div>
-                            <h4 class="intro-card-title">Experience</h4>
-                        </div>
-                        <p>Currently working as a developer, owning frontend architecture, app releases, and UI systems across React Native and web platforms.</p>
-                    </div>
-                </div>
+        <section id="home" class="section">
+            <header class="mast">
+                <strong>Josh Mansfield</strong>
+                <nav class="profile-links" aria-label="Contact and CV">
+                <a aria-label="GitHub" title="GitHub" href="https://github.com/JoshOn360Hz" target="_blank" rel="noopener"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a>
+                <a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/josh-mansfield-094a051a0" target="_blank" rel="noopener"><b>in</b></a>
+                <a aria-label="Email" title="Email" href="mailto:joshimansfield@icloud.com"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v14H2zM2 6l10 7 10-7"/></svg></a>
+                <a aria-label="CV" title="CV" href="assets/cv/Josh_Mansfield_CV.pdf" target="_blank" rel="noopener"><i class="profile-cv" aria-hidden="true"></i></a>
+                </nav>
+                <span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10q0 5-8 12Q4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 1-6 0 3 3 0 1 1 6 0"/></svg> London / Bristol, UK</span>
+            </header>
+            <canvas id="wave" aria-hidden="true"></canvas>
+            <h1>Hi, I'm Josh <img src="assets/ico/hand-wave.png" alt=""></h1>
+            <p class="role">Full-Stack Developer</p>
+            <p class="summary">Specialising in mobile development and user interface design, with experience delivering cross-platform applications, backend services and cloud infrastructure using SwiftUI, React Native, Go and AWS.</p>
+            <div class="actions">
+                <a href="mailto:joshimansfield@icloud.com"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 5h20v14H2zM2 6l10 7 10-7"/></svg> Get in touch</a>
+                <a href="assets/cv/Josh_Mansfield_CV.pdf" target="_blank">View CV <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19L19 5M6 5h13v13"/></svg></a>
             </div>
         </section>
 
         <section id="featured-projects" class="section">
             <div class="featured-section-header">
                 <h2 class="section-title">Featured Projects</h2>
-                <div style="display: flex; gap: 12px;">
-                    <a href="case-study.html" class="app-drawer-btn" style="text-decoration: none;">
-                        <i class="fa-solid fa-book-open"></i> Cumulus Case Study
-                    </a>
-                    <button id="openDrawer" class="app-drawer-btn" type="button" aria-controls="appDrawer" aria-expanded="false">
-                        <i class="fa-solid fa-grip"></i> View All
-                    </button>
-                </div>
+                <button id="openDrawer" class="app-drawer-btn" type="button" aria-controls="appDrawer" aria-expanded="false">
+                        <span class="view-all-label">View all<span> projects</span></span> <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></button>
             </div>
-            <div class="featured-projects-grid" id="featuredProjectsGrid">
+            <div class="featured-projects-grid showcase" id="featuredProjectsGrid">
                 <p class="projects-fallback-message">Loading featured projects...</p>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <h2 class="section-title">Projects</h2>
-            <div class="project-filters">
-                <button class="filter-btn active" data-filter="ios">iOS</button>
-                <button class="filter-btn" data-filter="web">Web</button>
-                <button class="filter-btn" data-filter="hardware">Hardware</button>
-                <button class="filter-btn" data-filter="other">Other</button>
-                
-            </div>
-            <div class="projects-grid" id="projectsGrid">
-                <p class="projects-fallback-message">Loading projects...</p>
             </div>
         </section>
 
@@ -131,176 +94,159 @@
         <div class="app-drawer-overlay" id="appDrawer" role="dialog" aria-modal="true" aria-labelledby="appDrawerTitle" aria-hidden="true">
             <div class="app-drawer">
                 <div class="app-drawer-header">
-                    <h3 id="appDrawerTitle">All Projects</h3>
+                    <h3 id="appDrawerTitle">Projects</h3>
                     <div class="drawer-controls">
-                        <div class="drawer-search-container">
-                            <i class="fa-solid fa-magnifying-glass"></i>
-                            <input type="text" id="drawerSearch" class="drawer-search" placeholder="Search projects...">
-                        </div>
-                        <div class="drawer-filters">
+                        <div class="drawer-filters" role="group" aria-label="Project category">
                             <button class="drawer-filter-btn active" data-filter="all">All</button>
                             <button class="drawer-filter-btn" data-filter="ios">iOS</button>
                             <button class="drawer-filter-btn" data-filter="web">Web</button>
                             <button class="drawer-filter-btn" data-filter="hardware">Hardware</button>
                             <button class="drawer-filter-btn" data-filter="other">Other</button>
                         </div>
+                        <label class="drawer-search-container">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                            <input type="search" id="drawerSearch" aria-label="Search projects" class="drawer-search" placeholder="Search projects or skills">
+                        </label>
                     </div>
                     <button class="drawer-close-btn" id="closeProjectDrawer" aria-label="Close projects drawer" type="button">
-                        <i class="fa-solid fa-xmark"></i>
+                        <svg width="18" height="18" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 4l12 12M4 16L16 4"/></svg>
                     </button>
                 </div>
-                <div class="app-drawer-grid" id="drawerProjects">
+                <div class="app-drawer-grid showcase" id="drawerProjects">
                     <!-- Projects will be dynamically inserted here -->
                 </div>
                 <div class="no-results" id="noResults" style="display: none;">
                     <i class="fa-solid fa-magnifying-glass"></i>
-                    <p>No results found</p>
+                    <p>No matching projects</p>
+                    <button id="resetProjects" type="button">Clear search and filters</button>
                 </div>
             </div>
         </div>
 
         <section id="experience" class="section">
             <h2 class="section-title">Experience</h2>
-            <div class="experience-timeline">
-                <div class="experience-card">
-                    <div class="timeline-icon">
-                        <i class="fa-solid fa-briefcase"></i>
-                    </div>
-                    <div class="experience-header">
-                        <div>
+            <div class="career">
+                <article class="role-entry">
+                    <span class="role-date ongoing">Aug 2025 – Present</span>
+                    <div class="role-body">
+                        <header>
                             <h3>Developer</h3>
-                            <p class="company">Pimento | <a href="https://getpimento.com" target="_blank">getpimento.com</a></p>
+                            <p><a href="https://getpimento.com" target="_blank">Pimento</a></p>
+                        </header>
+                        <ul>
+                            <li>I joined Pimento as the sole Frontend &amp; Mobile engineer, initially leading the rebuild of a legacy warehouse application and development of a new client-facing mobile app.</li>
+                            <li>My role has since expanded across the stack, contributing to production web, mobile, desktop and backend systems.</li>
+                            <li>I design and deliver features end to end, from UI/UX and React architecture to React Native applications, Electron tooling, hardware integrations and backend APIs.</li>
+                            <li>This includes dispatch workflows integrating barcode scanners, weighing scales and label printers through WebHID and Web Serial across browser and Electron environments.</li>
+                            <li>More recently, I have designed and implemented improvements to legacy backend architecture, including decomposing large API responses into independently loadable endpoints.</li>
+                            <li>This enables clients to fetch data in parallel, reducing payload size, load times and timeout risk while maintaining backwards compatibility for existing consumers.</li>
+                            <li>I also manage the release lifecycle across iOS, macOS and Android through App Store Connect and Google Play Console, taking features from initial problem definition through implementation, deployment and production iteration.</li>
+                            <li>All prototypes were created in Photoshop and implemented using React and React Native with a shared component system.</li>
+                        </ul>
+                        <div class="tech-badges">
+                            <span class="badge">React</span>
+                            <span class="badge">Expo</span>
+                            <span class="badge">TypeScript</span>
+                            <span class="badge">React Native</span>
+                            <span class="badge">Go</span>
+                            <span class="badge">Lucide</span>
+                            <span class="badge">Kubernetes</span>
+                            <span class="badge">App Store Connect</span>
                         </div>
-                        <span class="date">August 2025 – Current</span>
                     </div>
-                    <p class="experience-description">
-I joined Pimento as the sole Frontend & Mobile engineer, initially leading the rebuild of a legacy warehouse application and development of a new client-facing mobile app. My role has since expanded across the stack, contributing to production web, mobile, desktop and backend systems.
-<br><br>
-I design and deliver features end to end, from UI/UX and React architecture to React Native applications, Electron tooling, hardware integrations and backend APIs. This includes dispatch workflows integrating barcode scanners, weighing scales and label printers through WebHID and Web Serial across browser and Electron environments.
-<br><br>
-More recently, I have designed and implemented improvements to legacy backend architecture, including decomposing large API responses into independently loadable endpoints. This enables clients to fetch data in parallel, reducing payload size, load times and timeout risk while maintaining backwards compatibility for existing consumers.
-<br><br>
-I also manage the release lifecycle across iOS, macOS and Android through App Store Connect and Google Play Console, taking features from initial problem definition through implementation, deployment and production iteration.
-
-                    </p>
-                    <p class="experience-note">
-                        All prototypes were created in Photoshop and implemented using React and React Native with a shared component system.
-                    </p>
-                    <div class="tech-badges">
-                        <span class="badge">React</span>
-                        <span class="badge">Expo</span>
-                        <span class="badge">TypeScript</span>
-                        <span class="badge">React Native</span>
-                        <span class="badge">Go</span>
-                        <span class="badge">Lucide</span>
-                        <span class="badge">Kubernetes</span>
-                        <span class="badge">App Store Connect</span>
-                    </div>
-                </div>
-
-                <div class="experience-card">
-                    <div class="timeline-icon">
-                        <i class="fa-solid fa-building-columns"></i>
-                    </div>
-                    <div class="experience-header">
-                        <div>
+                </article>
+                <article class="role-entry">
+                    <span class="role-date">May 2026 – Sep 2026</span>
+                    <div class="role-body">
+                        <header>
                             <h3>Full Stack Engineer: Original Development Team</h3>
-                            <p class="company">HI Company | <a href="https://thehicompany.co.uk" target="_blank">thehicompany.co.uk</a></p>
+                            <p><a href="https://thehicompany.co.uk" target="_blank">HI Company</a></p>
+                        </header>
+                        <ul>
+                            <li>As part of the original three-person development team, I helped design and deliver a teaching and assessment platform from concept to working product in approximately three months.</li>
+                            <li>I designed and deployed the AWS infrastructure from scratch, including EKS, RDS, S3, SES, ECR, CloudFormation, Kubernetes, networking, secrets management and IAM.</li>
+                            <li>I also built containerised Go microservices with PostgreSQL, gRPC, Protocol Buffers and REST APIs, supported by Docker and GitHub Actions CI/CD pipelines.</li>
+                            <li>On the product side, I developed React and TypeScript dashboards for four user roles, including OTP/JWT authentication, RBAC, school and class management, content creation, and end-to-end assessment workflows for text, MCQ and video submissions.</li>
+                            <li>I worked directly with teachers and sixth-form leadership in weekly client meetings, translating feedback into technical decisions and rapid product iterations.</li>
+                        </ul>
+                        <div class="tech-badges">
+                            <span class="badge">Go</span>
+                            <span class="badge">React</span>
+                            <span class="badge">TypeScript</span>
+                            <span class="badge">PostgreSQL</span>
+                            <span class="badge">gRPC</span>
+                            <span class="badge">AWS</span>
+                            <span class="badge">Kubernetes</span>
+                            <span class="badge">Docker</span>
+                            <span class="badge">JWT / RBAC</span>
                         </div>
-                        <span class="date">May 2026 – Sept 2026</span>
                     </div>
-                    <p class="experience-description">
-                        As part of the original three-person development team, I helped design and deliver a teaching and assessment platform from concept to working product in approximately three months.
-                        <br><br>
-                        I designed and deployed the AWS infrastructure from scratch, including EKS, RDS, S3, SES, ECR, CloudFormation, Kubernetes, networking, secrets management and IAM. I also built containerised Go microservices with PostgreSQL, gRPC, Protocol Buffers and REST APIs, supported by Docker and GitHub Actions CI/CD pipelines.
-                        <br><br>
-                        On the product side, I developed React and TypeScript dashboards for four user roles, including OTP/JWT authentication, RBAC, school and class management, content creation, and end-to-end assessment workflows for text, MCQ and video submissions. I worked directly with teachers and sixth-form leadership in weekly client meetings, translating feedback into technical decisions and rapid product iterations.
-                    </p>
-                    <div class="tech-badges">
-                        <span class="badge">Go</span>
-                        <span class="badge">React</span>
-                        <span class="badge">TypeScript</span>
-                        <span class="badge">PostgreSQL</span>
-                        <span class="badge">gRPC</span>
-                        <span class="badge">AWS</span>
-                        <span class="badge">Kubernetes</span>
-                        <span class="badge">Docker</span>
-                        <span class="badge">JWT / RBAC</span>
-                    </div>
-                </div>
-
-                <div class="experience-card">
-                    <div class="timeline-icon">
-                        <i class="fa-solid fa-graduation-cap"></i>
-                    </div>
-                    <div class="experience-header">
-                        <div>
+                </article>
+                <article class="role-entry">
+                    <span class="role-date">Jul 2025 – Sep 2025</span>
+                    <div class="role-body">
+                        <header>
                             <h3>Golang Internship</h3>
-                            <p class="company">University of the West of England</p>
+                            <p>University of the West of England</p>
+                        </header>
+                        <ul>
+                            <li>During a Golang internship at the University of the West of England, I mentored students in Go and software development, created teaching materials, and developed tools for the Principles of Programming module.</li>
+                            <li>The role combined student support with practical software development, helping students work through technical problems and making core programming concepts easier to understand.</li>
+                        </ul>
+                        <div class="tech-badges">
+                            <span class="badge">Golang</span>
+                            <span class="badge">Teaching</span>
+                            <span class="badge">Mentoring</span>
                         </div>
-                        <span class="date">July 2025 – Sept 2025</span>
                     </div>
-                   <p class="experience-description">
-                        During a Golang internship at the University of the West of England, I mentored students in Go and software development, created teaching materials, and developed tools for the Principles of Programming module.
-                        <br><br>
-                        The role combined student support with practical software development, helping students work through technical problems and making core programming concepts easier to understand.
-                    </p>
-                    <div class="tech-badges">
-                        <span class="badge">Golang</span>
-                        <span class="badge">Teaching</span>
-                        <span class="badge">Mentoring</span>
-                    </div>
-                </div>
-                <div class="experience-card">
-                    <div class="timeline-icon">
-                        <i class="fa-brands fa-apple"></i>
-                    </div>
-                    <div class="experience-header">
-                        <div>
+                </article>
+                <article class="role-entry">
+                    <span class="role-date ongoing">Jan 2024 – Present</span>
+                    <div class="role-body">
+                        <header>
                             <h3>iOS App Development</h3>
-                            <p class="company">Self-Employed | <a href="https://appsbyjosh.com" target="_blank">Appsbyjosh.com</a></p>
+                            <p>Self-employed &middot; <a href="https://appsbyjosh.com" target="_blank">Appsbyjosh.com</a></p>
+                        </header>
+                        <ul>
+                            <li>Designing, developing, testing, and publishing iOS apps using Swift and SwiftUI, with supporting features built using WidgetKit, Combine, WeatherKit, Core Data, and Activity Kit.</li>
+                            <li>I manage the full product lifecycle from initial idea and UI design through implementation, TestFlight beta testing, App Store submission, and ongoing updates.</li>
+                            <li>I’ve published eight iOS apps on the App Store, covering weather, aviation, productivity, fitness and device diagnostics. My ninth app, UpLink, is a network strategy game in TestFlight beta.</li>
+                        </ul>
+                        <div class="tech-badges">
+                            <span class="badge">Swift</span>
+                            <span class="badge">SwiftUI</span>
+                            <span class="badge">WidgetKit</span>
+                            <span class="badge">Core Data</span>
+                            <span class="badge">ActivityKit</span>
                         </div>
-                        <span class="date">Jan 2024 – Current</span>
                     </div>
-                    <p class="experience-description">
-                        Designing, developing, testing, and publishing iOS apps using Swift and SwiftUI, with supporting features built using WidgetKit, Combine, WeatherKit, Core Data, and Activity Kit. I manage the full product lifecycle from initial idea and UI design through implementation, TestFlight beta testing, App Store submission, and ongoing updates. Seven apps are currently released, with two more in beta, spanning live-activity note taking, planespotting, health, and mobile diagnostics.
-                    </p>
-                    <div class="tech-badges">
-                        <span class="badge">Swift</span>
-                        <span class="badge">SwiftUI</span>
-                        <span class="badge">WidgetKit</span>
-                        <span class="badge">Core Data</span>
-                        <span class="badge">Activity Kit</span>
-                    </div>
-                </div>
-                <div class="experience-card">
-                    <div class="timeline-icon">
-                        <i class="fa-solid fa-laptop-code"></i>
-                    </div>
-                    <div class="experience-header">
-                        <div>
+                </article>
+                <article class="role-entry">
+                    <span class="role-date">Jan 2019 – Aug 2025</span>
+                    <div class="role-body">
+                        <header>
                             <h3>Web Development &amp; Technical Support</h3>
-                            <p class="company">Self-Employed | <a href="https://techbyjosh.dev" target="_blank">Techbyjosh.dev</a></p>
+                            <p>Self-employed &middot; <a href="https://techbyjosh.dev" target="_blank">Techbyjosh.dev</a></p>
+                        </header>
+                        <ul>
+                            <li>Provided end-to-end technology support for clients, combining responsive website design and development with practical hardware, software, and network support.</li>
+                            <li>Designed and built mobile-first websites with a focus on user experience, accessibility, SEO, and modern web standards, while also diagnosing hardware and software issues and setting up networks, cameras, servers, and access points.</li>
+                            <li>Managed projects from initial consultation through implementation, troubleshooting, and ongoing maintenance, translating non-technical requirements into reliable, cost-effective solutions.</li>
+                            <li>This work included system diagnostics, repairs, installations, and support across a wide range of client setups.</li>
+                        </ul>
+                        <div class="tech-badges">
+                            <span class="badge">HTML</span>
+                            <span class="badge">CSS</span>
+                            <span class="badge">JavaScript</span>
+                            <span class="badge">SEO</span>
+                            <span class="badge">Responsive Design</span>
+                            <span class="badge">Hardware Repair</span>
+                            <span class="badge">Network Setup</span>
+                            <span class="badge">Diagnostics</span>
+                            <span class="badge">System Maintenance</span>
                         </div>
-                        <span class="date">Jan 2019 – Aug 2025</span>
                     </div>
-                    <p class="experience-description">
-                        Provided end-to-end technology support for clients, combining responsive website design and development with practical hardware, software, and network support. Designed and built mobile-first websites with a focus on user experience, accessibility, SEO, and modern web standards, while also diagnosing hardware and software issues and setting up networks, cameras, servers, and access points.
-                        <br><br>
-                        Managed projects from initial consultation through implementation, troubleshooting, and ongoing maintenance, translating non-technical requirements into reliable, cost-effective solutions. This work included system diagnostics, repairs, installations, and support across a wide range of client setups.
-                    </p>
-                    <div class="tech-badges">
-                        <span class="badge">HTML</span>
-                        <span class="badge">CSS</span>
-                        <span class="badge">JavaScript</span>
-                        <span class="badge">SEO</span>
-                        <span class="badge">Responsive Design</span>
-                        <span class="badge">Hardware Repair</span>
-                        <span class="badge">Network Setup</span>
-                        <span class="badge">Diagnostics</span>
-                        <span class="badge">System Maintenance</span>
-                    </div>
-                </div>
+                </article>
             </div>
         </section>
 
@@ -309,139 +255,138 @@ I also manage the release lifecycle across iOS, macOS and Android through App St
             
             <div class="skills-grid">
                 <div class="skill-group">
-                    <div class="skill-header">
-                        <div class="skill-icon" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
-                            <i class="fa-brands fa-apple"></i>
-                        </div>
-                        <h3>iOS & Mobile</h3>
-                    </div>
-                    <div class="skill-list">
-                        <div class="skill-item">Swift & SwiftUI</div>
-                        <div class="skill-item">WidgetKit & Live Activities</div>
-                        <div class="skill-item">Core Data & WeatherKit</div>
-                        <div class="skill-item">React Native & Expo</div>
-                        <div class="skill-item">App Store Connect</div>
-                    </div>
+                    <h3>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M8 2h8a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H8a3 3 0 0 1-3-3V5a3 3 0 0 1 3-3ZM10 5h4M11 19h2"/>
+                        </svg>
+                        iOS &amp; Mobile
+                    </h3>
+                    <ul class="skill-list">
+                        <li>Swift</li>
+                        <li>SwiftUI</li>
+                        <li>React Native</li>
+                    </ul>
+                    <dl>
+                        <dt>App frameworks</dt>
+                        <dd>Expo, WidgetKit, ActivityKit, Live&nbsp;Activities, Combine, SpriteKit</dd>
+                        <dt>Data &amp; device APIs</dt>
+                        <dd>Core&nbsp;Data, Keychain, HealthKit, WeatherKit, Core&nbsp;Location, DeviceActivity</dd>
+                    </dl>
                 </div>
                 <div class="skill-group">
-                    <div class="skill-header">
-                        <div class="skill-icon" style="background: linear-gradient(135deg, #06beb6 0%, #48b1bf 100%);">
-                            <i class="fa-solid fa-code"></i>
-                        </div>
-                        <h3>Web Development</h3>
-                    </div>
-                    <div class="skill-list">
-                        <div class="skill-item">React & TypeScript</div>
-                        <div class="skill-item">HTML, CSS & JavaScript</div>
-                        <div class="skill-item">Tailwind & ShadCN</div>
-                        <div class="skill-item">Vite & Modern Tooling</div>
-                        <div class="skill-item">Responsive Design</div>
-                    </div>
+                    <h3>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M7 7l-5 5 5 5M17 7l5 5-5 5M14 4l-4 16"/>
+                        </svg>
+                        Frontend &amp; Desktop
+                    </h3>
+                    <ul class="skill-list">
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Electron</li>
+                    </ul>
+                    <dl>
+                        <dt>Web &amp; UI</dt>
+                        <dd>HTML, CSS, JavaScript, Tailwind CSS, shadcn/ui, Lucide</dd>
+                        <dt>Tooling &amp; browser APIs</dt>
+                        <dd>Vite, WebAssembly, WebHID, Web&nbsp;Serial</dd>
+                    </dl>
                 </div>
                 <div class="skill-group">
-                    <div class="skill-header">
-                        <div class="skill-icon" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
-                            <i class="fa-solid fa-microchip"></i>
-                        </div>
-                        <h3>Systems & Tools</h3>
-                    </div>
-                    <div class="skill-list">
-                        <div class="skill-item">C/C++ & Arduino</div>
-                        <div class="skill-item">Python & Flask</div>
-                        <div class="skill-item">System Modifications</div>
-                        <div class="skill-item">Git & Version Control</div>
-                        <div class="skill-item">Technical Support</div>
-                        <div class="skill-item">Kubernetes</div>
-                    </div>
+                    <h3>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 4h18v6H3zM3 14h18v6H3zM6 7h1M6 17h1"/>
+                        </svg>
+                        Backend &amp; APIs
+                    </h3>
+                    <ul class="skill-list">
+                        <li>Go</li>
+                        <li>Python</li>
+                        <li>PostgreSQL</li>
+                    </ul>
+                    <dl>
+                        <dt>Services &amp; data</dt>
+                        <dd>Flask, SQL, Microservices, REST APIs, gRPC, Protocol&nbsp;Buffers</dd>
+                        <dt>Authentication &amp; access</dt>
+                        <dd>OTP, JWT, Role-based access control</dd>
+                    </dl>
                 </div>
-            </div>
-            <div class="cv-button-container">
-                <a href="assets/cv/Josh_Mansfield_CV.pdf" target="_blank" class="cv-button">
-                    <i class="fa-solid fa-file-pdf"></i> View CV
-                </a>
-                <a href="term.html" class="cv-button alternative-ui-button">
-                    <i class="fa-brands fa-apple"></i> Alternative UI
-                </a>
+                <div class="skill-group">
+                    <h3>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M6 19a5 5 0 0 1-1-9.9A7 7 0 0 1 18.6 10a4.5 4.5 0 0 1-.1 9Z"/>
+                        </svg>
+                        Cloud &amp; DevOps
+                    </h3>
+                    <ul class="skill-list">
+                        <li>AWS</li>
+                        <li>Docker</li>
+                        <li>Kubernetes</li>
+                    </ul>
+                    <dl>
+                        <dt>AWS infrastructure</dt>
+                        <dd>EKS, RDS, S3, SES, ECR, IAM, CloudFormation</dd>
+                        <dt>Version control &amp; delivery</dt>
+                        <dd>Git, GitHub&nbsp;Actions, CI/CD</dd>
+                    </dl>
+                </div>
+                <div class="skill-group">
+                    <h3>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 4h18v16H3zM3 9h18M10 9v11"/>
+                        </svg>
+                        UI Design &amp; Delivery
+                    </h3>
+                    <ul class="skill-list">
+                        <li>UI Design</li>
+                        <li>Prototyping</li>
+                        <li>Photoshop</li>
+                    </ul>
+                    <dl>
+                        <dt>Interface development</dt>
+                        <dd>Reusable Components, Responsive Design, Accessibility, SEO</dd>
+                        <dt>Testing &amp; publishing</dt>
+                        <dd>TestFlight, App&nbsp;Store Connect, Google&nbsp;Play Console</dd>
+                    </dl>
+                </div>
+                <div class="skill-group">
+                    <h3>
+                        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M5 5h14v14H5zM9 9h6v6H9zM9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3M19 9h3m-3 6h3"/>
+                        </svg>
+                        Systems &amp; Hardware
+                    </h3>
+                    <ul class="skill-list">
+                        <li>C/C++</li>
+                        <li>Arduino</li>
+                        <li>IoT</li>
+                    </ul>
+                    <dl>
+                        <dt>Integration</dt>
+                        <dd>Electronics, Hardware Integration, System Modifications, Network Setup</dd>
+                        <dt>Support &amp; maintenance</dt>
+                        <dd>Diagnostics, Hardware Repair, System Maintenance, Technical Support</dd>
+                    </dl>
+                </div>
             </div>
         </section>
     </main>
     
-    <!-- Mobile Hamburger Menu -->
-    <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menu" aria-controls="mobileNavDrawer" aria-expanded="false" type="button">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-    
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
-        <div class="mobile-nav-header">
-            <h3>Josh Mansfield</h3>
-            <button class="close-drawer" id="closeMobileMenu" aria-label="Close Menu" type="button">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-        </div>
-        <nav class="mobile-nav-links">
-            <a href="#home" class="mobile-nav-link">
-                <i class="fa-solid fa-house"></i>
-                <span>Home</span>
-            </a>
-            <a href="#projects" class="mobile-nav-link">
-                <i class="fa-solid fa-file-code"></i>
-                <span>Projects</span>
-            </a>
-            <a href="case-study.html" class="mobile-nav-link">
-                <i class="fa-solid fa-star"></i>
-                <span>Cumulus Case Study</span>
-            </a>
-            <a href="#experience" class="mobile-nav-link">
-                <i class="fa-solid fa-briefcase"></i>
-                <span>Experience</span>
-            </a>
-            <a href="#skills" class="mobile-nav-link">
-                <i class="fa-solid fa-code"></i>
-                <span>Skills</span>
-            </a>
-            <div class="mobile-nav-divider"></div>
-            <a href="https://github.com/JoshOn360Hz" target="_blank" class="mobile-nav-link">
-                <i class="fa-brands fa-github"></i>
-                <span>GitHub</span>
-            </a>
-            <a href="https://www.linkedin.com/in/josh-mansfield-094a051a0" target="_blank" class="mobile-nav-link">
-                <i class="fa-brands fa-linkedin"></i>
-                <span>LinkedIn</span>
-            </a>
-            <a href="mailto:joshimansfield@icloud.com" class="mobile-nav-link">
-                <i class="fa-solid fa-envelope"></i>
-                <span>Email</span>
-            </a>
-            <a href="assets/cv/Josh_Mansfield_CV.pdf" target="_blank" class="mobile-nav-link">
-                <img src="assets/icon/cv.png" alt="CV" class="mobile-cv-icon">
-                <span>CV</span>
-            </a>
-        </nav>
-    </div>
-    
-    <nav class="dock">
+    <nav class="dock portfolio-dock" aria-label="Portfolio">
         <ul>
-            <li><a href="#home" title="Home"><i class="fa-solid fa-house"></i><span>Home</span></a></li>
-            <li class="projects-nav-link"><a href="#projects" title="Projects"><i class="fa-solid fa-file-code"></i><span>Projects</span></a></li>
-            <li><a href="#featured-projects" title="Featured Projects"><i class="fa-solid fa-star"></i><span>Featured</span></a></li>
-            <li><a href="#experience" title="Experience"><i class="fa-solid fa-briefcase"></i><span>Experience</span></a></li>
-            <li><a href="#skills" title="Skills"><i class="fa-solid fa-code"></i><span>Skills</span></a></li>
-            <li class="divider"></li>
-            <li><a href="https://github.com/JoshOn360Hz" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a></li>
-            <li><a href="https://www.linkedin.com/in/josh-mansfield-094a051a0" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
-            <li><a href="mailto:joshimansfield@icloud.com" target="_blank" title="Email"><i class="fa-solid fa-envelope"></i></a></li>
-            <li><a href="assets/cv/Josh_Mansfield_CV.pdf" target="_blank" title="CV/Resume" class="cv-link"><img src="assets/icon/cv.png" alt="CV" class="cv-icon"></a></li>
-            <li class="divider divider-before-all-projects"></li>
-            <li class="all-projects-dock-item"><a href="#" id="openDrawerDock" title="All Projects" aria-controls="appDrawer" aria-expanded="false"><i class="fa-solid fa-grip"></i><span>Projects</span></a></li>
+            <li><a href="#home" title="Home" aria-label="Home"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10l9-8 9 8v11h-6v-7H9v7H3z"/></svg><span>Home</span></a></li>
+            <li><a href="#featured-projects" title="Featured Projects"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3 7 7 .7-5 5 1.4 7-6.4-3.6-6.4 3.6 1.4-7-5-5L9 9z"/></svg><span>Featured</span></a></li>
+            <li><a href="#experience" title="Experience" aria-label="Experience"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h20v14H2zM8 7V3h8v4M2 12q10 4 20 0M12 13v3"/></svg><span>Experience</span></a></li>
+            <li><a href="#skills" title="Skills" aria-label="Skills"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg><span>Skills</span></a></li>
+            <li class="all-projects-dock-item"><a href="#" id="openDrawerDock" aria-label="All projects" title="All Projects" aria-controls="appDrawer" aria-expanded="false"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><span>Projects</span></a></li>
         </ul>   
     </nav>
     <script src="src/script/default/ProjectsData.js"></script>
     <script src="src/script/default/DrawerUtils.js"></script>
     <script src="src/script/default/Navigation.js"></script>    
-    <script src="src/script/default/MobileMenu.js"></script>
+    <script src="src/script/default/PortfolioHeader.js"></script>
+    <script src="src/script/default/Experience.js"></script>
+
 
 </body>
 </html>
