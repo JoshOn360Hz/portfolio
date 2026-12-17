@@ -28,7 +28,16 @@
 #home .mast strong { font-size: clamp(15px, 4.6vw, 18px) }
 html { --mast-height: calc(68px + env(safe-area-inset-top)) }
 .section:not(#home) { scroll-margin-top: var(--mast-height) }
-#home.section { padding-top: calc(var(--mast-height) + 40px) }
+#home.section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding-block: calc(var(--mast-height) + 24px) calc(100px + env(safe-area-inset-bottom));
+    margin-bottom: 0;
+}
 #home .mast {
     position: fixed;
     inset: 0 0 auto;
@@ -42,6 +51,16 @@ html { --mast-height: calc(68px + env(safe-area-inset-top)) }
     backdrop-filter: blur(20px);
 }
 @media (max-width: 768px) {
+    #home.section { padding-top: calc(var(--mast-height) + clamp(24px, 24svh - 120px, 120px)) }
+    #home #wave {
+        top: max(135px, 50% - 210px);
+        left: 50%;
+        width: 100vw;
+        height: clamp(200px, 38svh, 380px);
+        transform: translate(-50%, -50%);
+        opacity: .62;
+        mask-image: linear-gradient(transparent, black 25%, black 62%, transparent 97%);
+    }
     #home .mast:not(.is-scrolled) {
         background: transparent;
         -webkit-backdrop-filter: none;
@@ -49,23 +68,40 @@ html { --mast-height: calc(68px + env(safe-area-inset-top)) }
     }
     #home .mast.is-hidden:not(:has(:focus-visible)) { transform: translateY(-100%) }
 }
+@media (max-width: 768px) and (max-height: 690px) {
+    #home #wave {
+        opacity: .4;
+        mask-image: linear-gradient(transparent 22%, black 45%, transparent 90%);
+    }
+}
 @media (prefers-reduced-motion: no-preference) {
     #home .mast { transition: transform .22s ease }
 }
 .dock.portfolio-dock {
     display: block;
     bottom: max(14px, env(safe-area-inset-bottom));
-    width: min(96vw, 440px);
+    width: min(94vw, max(300px, 87vw), 370px);
     border-radius: 999px;
     padding: 6px;
 }
 .dock.portfolio-dock ul { gap: 2px }
 .portfolio-dock li { flex: 1; min-width: 0 }
 @media (max-width: 768px) {
-    .portfolio-dock li:has(a[href="#experience"]) { flex: 1.2 }
+    .dock.portfolio-dock {
+        padding: 4px;
+        background: rgb(24 24 31 / 55%);
+    }
+    .dock.portfolio-dock li a {
+        color: #cccddd;
+        transition: background-color .2s, color .2s;
+    }
+    .dock.portfolio-dock li a.active {
+        background: #8777ff36;
+        color: #c3baff;
+    }
 }
 .dock.portfolio-dock li a {
-    height: 56px;
+    height: 48px;
     flex-direction: column;
     gap: 4px;
     padding: 0;
@@ -74,11 +110,11 @@ html { --mast-height: calc(68px + env(safe-area-inset-top)) }
 }
 .portfolio-dock li a span {
     display: block;
-    font-size: clamp(10px, 2.9vw, 12px);
+    font-size: clamp(10px, 2.7vw, 12px);
     font-weight: 600;
     line-height: 1.2;
 }
-.portfolio-dock svg { width: 22px; height: 22px }
+.portfolio-dock svg { width: 20px; height: 20px }
 .portfolio-dock a:active { background: #ffffff20 }
 
 html { scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom)) }
@@ -92,16 +128,6 @@ html { scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom)) }
     #home .mast span {
         border-left: 1px solid #ffffff30;
         padding-left: 22px;
-    }
-    #home.section {
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: flex-start;
-        min-height: 100vh;
-        min-height: 100dvh;
-        padding-block: calc(var(--mast-height) + 24px) 100px;
-        margin-bottom: 0;
     }
     #home #wave {
         top: 50%;
