@@ -97,7 +97,7 @@
     cursor: pointer;
 }
 .drawer-filter-btn.active, .drawer-filter-btn:hover { color: white }
-.drawer-filter-btn:focus-visible { outline-offset: 1px }
+.drawer-filter-btn:focus-visible { outline-offset: -2px; outline-color: white }
 .drawer-search-container {
     flex: 1 1 320px;
     max-width: 390px;
