@@ -136,6 +136,18 @@ html { scroll-padding-bottom: calc(104px + env(safe-area-inset-bottom)) }
     .dock.portfolio-dock { width: max-content; bottom: 18px }
     .dock.portfolio-dock ul { gap: 6px }
     .dock.portfolio-dock li { flex: none }
+    .portfolio-dock .all-projects-dock-item {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-left: 4px;
+    }
+    .all-projects-dock-item::before {
+        content: "";
+        width: 1px;
+        height: 20px;
+        background: #ffffff30;
+    }
     .dock.portfolio-dock li a {
         height: 44px;
         flex-direction: row;
